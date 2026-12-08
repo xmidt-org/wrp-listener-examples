@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/wrp-listener-examples/configurableListener instead.
 module github.com/xmidt-org/wrp-listener-examples/configurableListener
 
 go 1.18

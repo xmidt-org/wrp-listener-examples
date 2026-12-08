@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/wrp-listener-examples/timedListener instead.
 module github.com/xmidt-org/wrp-listener-examples/timedListener
 
 go 1.18

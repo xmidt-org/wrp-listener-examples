@@ -1,4 +1,10 @@
 # wrp-listener-examples
+
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/wrp-listener-examples](https://github.com/rdkcentral/wrp-listener-examples).
+> Please open issues and pull requests there.
+
 Examples using wrp-listener.
 
 By moving these out of the wrp-listener library repository dependencies are
